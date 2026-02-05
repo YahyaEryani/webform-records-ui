@@ -1,0 +1,83 @@
+/* Modal Overlay (full-screen) */
+
+.msyModal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+}
+
+
+/* Backdrop (click-to-close) */
+
+.msyModal__backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  padding: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+
+/* Modal Panel (centered container) */
+
+.msyModal__panel {
+  position: relative;
+  width: min(850px, calc(100% - 96px));
+  margin: 70px auto;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 18px 70px rgba(0, 0, 0, 0.35);
+
+  /* Prevent overflow on small screens: scroll inside panel */
+  max-height: calc(100vh - 48px);
+  overflow: auto;
+}
+
+
+/* Header (title + close) */
+
+.msyModal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid #efefef;
+}
+
+.msyModal__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1f2a37;
+}
+
+.msyModal__close {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+  color: #7a7a7a;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.msyModal__close:hover {
+  background: #f3f3f3;
+}
+
+
+/* Body */
+
+.msyModal__body {
+  padding: 10px 120px 10px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 720px) {
+  .msyModal__panel {
+    width: calc(100% - 18px);
+    margin: 18px auto;
+  }
+}

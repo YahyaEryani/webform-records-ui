@@ -1,0 +1,31 @@
+@font-face {
+  font-family: "Lusail";
+  src: url("/public/assets/fonts/Lusail-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lusail";
+  src: url("/public/assets/fonts/Lusail-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lusail";
+  src: url("/public/assets/fonts/Lusail-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lusail";
+  src: url("/public/assets/fonts/Lusail-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

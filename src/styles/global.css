@@ -1,0 +1,19 @@
+/* Global reset + base font */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-primary), system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#root {
+  min-height: 100%;
+}
+
+/* App layout shell: header / content / footer */
+.appShell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}

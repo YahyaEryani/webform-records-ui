@@ -1,0 +1,14 @@
+:root {
+  --font-primary: "Lusail";
+  --header-height: 340px;
+  --page-max-width: 1280px;
+  --page-padding-x: 24px;
+
+  --text-on-dark: rgba(255, 255, 255, 0.95);
+  --text-on-dark-muted: rgba(255, 255, 255, 0.85);
+
+  --icon-ring: rgba(255, 255, 255, 0.55);
+  --icon-hover: rgba(255, 255, 255, 0.14);
+
+  --shadow-soft: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
